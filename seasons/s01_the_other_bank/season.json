@@ -1,0 +1,258 @@
+{
+  "season_id": "s01_the_other_bank",
+  "series_title": "THE LAST RADIO CALL",
+  "season_title": "Season 1: The Other Bank",
+  "style_anchor": "Stylized cinematic 3D/2.5D animated thriller (Arcane / Love Death + Robots painterly realism), first-person POV camera on a narrow wooden riverboat on the Amazon at deep twilight, heavy mist, dark teal-blue shadows, warm amber flashlight beams, dramatic rim lighting, 9:16 vertical framing, no text on screen.",
+  "continuity_lock": {
+    "guide": "Weathered South American river guide in a matte dark-yellow hooded raincoat, subtle V-shaped tear on the LEFT wrist cuff starting in Episode 2.",
+    "player_hands": "First-person left hand holding a rugged black handheld walkie-talkie with a red TX LED; right hand holding a heavy metal flashlight.",
+    "voice_actor": "en-US-AndrewNeural (same voice actor for BOTH Radio and Guide — key plot clue!)"
+  },
+  "episodes": [
+    {
+      "ep": 1,
+      "slug": "ep01_blink_twice",
+      "title": "Blink Twice",
+      "yt_title": "He blinked back from the other bank... | The Last Radio Call Ep 1 #shorts",
+      "yt_comment": "Wait... if the guide only brought ONE flashlight, who blinked back from the trees? Drop your theory below — Ep 2 reveals the first clue.",
+      "tags": ["the last radio call", "pov mystery", "animated thriller", "short horror story", "amazon river", "shorts"],
+      "duration_target": 22,
+      "shots": [
+        {
+          "id": "shot_1",
+          "dur": 4.5,
+          "ai_video_prompt": "First-person POV sitting on a wooden boat drifting on a misty Amazon river at deep twilight. Left hand in foreground holds a rugged black walkie-talkie with a glowing red LED. Ahead on the boat, a guide in a yellow raincoat ties a rope. Painterly cinematic 3D animation, moody dark teal and amber lighting, gentle boat rock, 9:16 vertical.",
+          "speaker": "RADIO",
+          "filter": "radio",
+          "line": "The light on the seat. Blink it twice.",
+          "line_start": 0.85,
+          "sfx": ["squelch_in@0.65", "squelch_out@4.1"]
+        },
+        {
+          "id": "shot_2",
+          "dur": 8.5,
+          "ai_video_prompt": "First-person POV right hand lifts a metal flashlight and shines it twice across a dark misty Amazon river toward dense black jungle trees on the opposite bank. Pause in darkness, then TWO warm yellow light flashes blink back from deep between the opposite trees, dimly revealing a hooded figure in a yellow raincoat. Painterly cinematic 3D animation, eerie mist, 9:16 vertical.",
+          "speaker": null,
+          "filter": null,
+          "line": null,
+          "sfx": ["flash_click@5.0", "flash_click@6.1", "sub_hit@8.6", "sub_hit@10.0"]
+        },
+        {
+          "id": "shot_3",
+          "dur": 7.2,
+          "ai_video_prompt": "First-person POV quickly turns toward the front of the boat. The river guide in a yellow raincoat is staring frozen across the water at the opposite bank, then slowly turns his head toward the camera with quiet dread. Painterly cinematic 3D animation, dark twilight mist, subtle rain, 9:16 vertical.",
+          "speaker": "GUIDE",
+          "filter": "clean",
+          "line": "I only brought one flashlight.",
+          "line_start": 1.4,
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "ep": 2,
+      "slug": "ep02_the_v_tear",
+      "title": "The Left Sleeve",
+      "yt_title": "Look at his left sleeve... | The Last Radio Call Ep 2 #shorts",
+      "yt_comment": "Did you catch the V-shaped tear BEFORE the branch even hit the boat? Watch closely...",
+      "tags": ["the last radio call", "pov mystery", "animated thriller", "time loop", "short horror story", "shorts"],
+      "duration_target": 24,
+      "shots": [
+        {
+          "id": "shot_1",
+          "dur": 5.8,
+          "ai_video_prompt": "First-person POV on a misty Amazon boat at dusk. Walkie-talkie in left hand crackles with red LED glowing. Dark jungle bank glides past in background. Painterly cinematic 3D animation, tense atmosphere, 9:16 vertical.",
+          "speaker": "RADIO",
+          "filter": "radio",
+          "line": "Don't shine it at the trees. Shine it on my left sleeve.",
+          "line_start": 0.75,
+          "sfx": ["squelch_in@0.55"]
+        },
+        {
+          "id": "shot_2",
+          "dur": 7.5,
+          "ai_video_prompt": "First-person POV flashlight beam clicks on, illuminating the river guide's intact, smooth yellow raincoat left cuff as he holds the boat oar. He glances down confused. Painterly cinematic 3D animation, moody warm beam against dark teal twilight, 9:16 vertical.",
+          "speaker": "GUIDE",
+          "filter": "clean",
+          "line": "Why are you looking at my arm? It's not torn.",
+          "line_start": 1.8,
+          "sfx": ["flash_click@0.9"]
+        },
+        {
+          "id": "shot_3",
+          "dur": 8.5,
+          "ai_video_prompt": "Sudden jolt as a low jagged jungle branch scrapes the boat; sharp tear rips a clean V-shaped notch into the guide's yellow raincoat left cuff. Camera snaps to the fresh V-shaped tear under the flashlight beam. Painterly cinematic 3D animation, dramatic handheld shake, 9:16 vertical.",
+          "speaker": "RADIO",
+          "filter": "radio",
+          "line": "Now look at the other bank again.",
+          "line_start": 3.8,
+          "sfx": ["rip@1.0", "sub_hit@1.0", "squelch_in@3.5"]
+        }
+      ]
+    },
+    {
+      "ep": 3,
+      "slug": "ep03_three_minutes",
+      "title": "Three Minutes",
+      "yt_title": "Why is the radio 3 minutes ahead of us? | The Last Radio Call Ep 3 #shorts",
+      "yt_comment": "Wait a second... check the watch timestamp in Ep 3. What happens when the two boats reach the bend?",
+      "tags": ["the last radio call", "pov mystery", "time anomaly", "animated thriller", "shorts"],
+      "duration_target": 25,
+      "shots": [
+        {
+          "id": "shot_1",
+          "dur": 6.5,
+          "ai_video_prompt": "First-person POV raises binoculars or zooms across the misty Amazon river toward the figure in the yellow raincoat on the opposite bank; through the dim flashlight glow, the distant figure's left cuff clearly has the exact same V-shaped tear. Painterly cinematic 3D animation, 9:16 vertical.",
+          "speaker": "GUIDE",
+          "filter": "clean",
+          "line": "That's my tear. How does he have it already?",
+          "line_start": 1.2,
+          "sfx": ["sub_hit@0.6"]
+        },
+        {
+          "id": "shot_2",
+          "dur": 7.5,
+          "ai_video_prompt": "First-person POV looks down at a glowing analog wristwatch on the left wrist reading 6:42 PM next to the walkie-talkie. Red LED blinks steadily as mist curls over the dark water. Painterly cinematic 3D animation, 9:16 vertical.",
+          "speaker": "RADIO",
+          "filter": "radio",
+          "line": "Check your watch. It's six forty-two where you are.",
+          "line_start": 0.9,
+          "sfx": ["squelch_in@0.65"]
+        },
+        {
+          "id": "shot_3",
+          "dur": 9.0,
+          "ai_video_prompt": "First-person POV looks up as the narrow river bends into a thick fog wall ahead; the boat drifts silently toward the bend while the guide grips the oar tightly. Painterly cinematic 3D animation, deep ominous twilight, 9:16 vertical.",
+          "speaker": "RADIO",
+          "filter": "radio",
+          "line": "It's six forty-five where I am. Don't turn left at the bend.",
+          "line_start": 1.2,
+          "sfx": ["sub_hit@4.8"]
+        }
+      ]
+    },
+    {
+      "ep": 4,
+      "slug": "ep04_the_bend",
+      "title": "Don't Turn Left",
+      "yt_title": "The radio warned us not to turn left... | The Last Radio Call Ep 4 #shorts",
+      "yt_comment": "Would you trust a voice on the radio that sounds like your own guide? Yes or No?",
+      "tags": ["the last radio call", "pov mystery", "animated thriller", "amazon river", "shorts"],
+      "duration_target": 26,
+      "shots": [
+        {
+          "id": "shot_1",
+          "dur": 7.0,
+          "ai_video_prompt": "First-person POV on the riverboat approaching a dark fork in the Amazon river: left channel is wide and calm under mist, right channel is narrow and choked with tangled roots. Painterly cinematic 3D animation, 9:16 vertical.",
+          "speaker": "GUIDE",
+          "filter": "clean",
+          "line": "The left channel is the only way back to camp. The right is a dead end.",
+          "line_start": 0.8,
+          "sfx": []
+        },
+        {
+          "id": "shot_2",
+          "dur": 8.0,
+          "ai_video_prompt": "First-person POV holds the walkie-talkie closer; static surges violently and the red LED flickers erratically while distant low splashing echoes from the left channel. Painterly cinematic 3D animation, 9:16 vertical.",
+          "speaker": "RADIO",
+          "filter": "radio",
+          "line": "We took the left channel three minutes ago. That's why I'm on the bank.",
+          "line_start": 0.9,
+          "sfx": ["squelch_in@0.6", "sub_hit@5.2"]
+        },
+        {
+          "id": "shot_3",
+          "dur": 9.0,
+          "ai_video_prompt": "First-person POV pans across the dark left channel as a massive submerged ripple rises silently beneath the surface, rocking the wooden boat. The guide freezes mid-stroke, his torn V-shaped yellow cuff gripping the oar. Painterly cinematic 3D animation, 9:16 vertical.",
+          "speaker": "GUIDE",
+          "filter": "clean",
+          "line": "Wait... if you're on the bank, where is the boat?",
+          "line_start": 2.0,
+          "sfx": ["sub_hit@1.5"]
+        }
+      ]
+    },
+    {
+      "ep": 5,
+      "slug": "ep05_empty_water",
+      "title": "Empty Water",
+      "yt_title": "If he's on the bank, where is our boat? | The Last Radio Call Ep 5 #shorts",
+      "yt_comment": "Only 1 episode left in Season 1! Do they break the 3-minute loop or repeat it?",
+      "tags": ["the last radio call", "pov mystery", "animated thriller", "cliffhanger", "shorts"],
+      "duration_target": 25,
+      "shots": [
+        {
+          "id": "shot_1",
+          "dur": 7.5,
+          "ai_video_prompt": "First-person POV shines the flashlight down into the black Amazon water beside the boat; broken wooden planks float slowly past from upstream. Painterly cinematic 3D animation, stark flashlight beam, 9:16 vertical.",
+          "speaker": "RADIO",
+          "filter": "radio",
+          "line": "It didn't make it past the bend. Only one of us swam out.",
+          "line_start": 0.9,
+          "sfx": ["squelch_in@0.6", "sub_hit@4.4"]
+        },
+        {
+          "id": "shot_2",
+          "dur": 7.5,
+          "ai_video_prompt": "First-person POV snaps up to the river guide. He stares at the narrow right channel, then hard-steers the wooden oar toward the dark tangled roots on the right, away from the calm left water. Painterly cinematic 3D animation, urgent motion, 9:16 vertical.",
+          "speaker": "GUIDE",
+          "filter": "clean",
+          "line": "Hold on. We're taking the right channel.",
+          "line_start": 1.2,
+          "sfx": []
+        },
+        {
+          "id": "shot_3",
+          "dur": 8.0,
+          "ai_video_prompt": "First-person POV looks back across the river as the boat enters the narrow right channel; on the opposite bank, the distant yellow-raincoat figure slowly lowers his flashlight and fades into the mist. Painterly cinematic 3D animation, haunting twilight, 9:16 vertical.",
+          "speaker": "RADIO",
+          "filter": "radio",
+          "line": "Good. Now wait three minutes... and listen.",
+          "line_start": 1.4,
+          "sfx": ["squelch_in@1.1", "squelch_out@6.8"]
+        }
+      ]
+    },
+    {
+      "ep": 6,
+      "slug": "ep06_the_other_bank",
+      "title": "The Other Bank",
+      "yt_title": "SEASON 1 FINALE: Who was on the other bank? | The Last Radio Call Ep 6 #shorts",
+      "yt_comment": "Season 1 complete! Did you catch the twist at the very end? Subscribe for Season 2: Station 404 (Arctic).",
+      "tags": ["the last radio call", "season finale", "pov mystery", "time loop twist", "animated thriller", "shorts"],
+      "duration_target": 28,
+      "shots": [
+        {
+          "id": "shot_1",
+          "dur": 8.0,
+          "ai_video_prompt": "First-person POV emerges from the narrow root-choked channel onto a quiet muddy bank overlooking the main river bend at twilight. The boat scrapes softly onto shore. The watch reads 6:45 PM. Painterly cinematic 3D animation, 9:16 vertical.",
+          "speaker": "GUIDE",
+          "filter": "clean",
+          "line": "We made it. Look—there's another boat coming up the bend.",
+          "line_start": 1.4,
+          "sfx": []
+        },
+        {
+          "id": "shot_2",
+          "dur": 9.0,
+          "ai_video_prompt": "First-person POV looks across the misty river from the trees on the bank. Across the water drifts the EXACT same wooden boat—with a guide in a yellow raincoat tying a rope and a passenger holding a walkie-talkie. Painterly cinematic 3D animation, breathtaking reveal, 9:16 vertical.",
+          "speaker": "GUIDE",
+          "filter": "clean",
+          "line": "Wait... that's us. Three minutes ago.",
+          "line_start": 2.2,
+          "sfx": ["sub_hit@2.0"]
+        },
+        {
+          "id": "shot_3",
+          "dur": 9.0,
+          "ai_video_prompt": "First-person POV watches the guide beside you lift his torn V-shaped yellow sleeve, press the walkie-talkie button with a red LED glow, and raise his single flashlight toward the boat across the water. Painterly cinematic 3D animation, full-circle chills, 9:16 vertical.",
+          "speaker": "GUIDE",
+          "filter": "clean",
+          "line": "The light on the seat. Blink it twice.",
+          "line_start": 2.4,
+          "sfx": ["squelch_in@2.0", "flash_click@6.2", "flash_click@7.1"]
+        }
+      ]
+    }
+  ]
+}

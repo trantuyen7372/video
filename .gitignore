@@ -1,0 +1,8 @@
+.env
+client_secret*.json
+rendered/
+assets/clips/*/*/*.mp4
+reports/
+__pycache__/
+*.pyc
+.DS_Store
